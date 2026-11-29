@@ -1,0 +1,253 @@
+{
+  "title": "Catalogo dei corsi di formazione",
+  "description": "Consulta i corsi interni, verifica date e posti disponibili e registra nuove proposte formative.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-corsi",
+      "title": "Catalogo corsi",
+      "description": "Esplora l’offerta formativa e i posti disponibili per ciascun corso.",
+      "metrics": [
+        {
+          "label": "Corsi attivi",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "46"
+        },
+        {
+          "label": "Corsi in presenza",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Riva",
+          "12/06/2026",
+          "8"
+        ],
+        [
+          "Pratiche digitali",
+          "Strumenti digitali",
+          "Vela Neri",
+          "13/06/2026",
+          "4"
+        ],
+        [
+          "Accoglienza efficace",
+          "Servizi",
+          "Nubi Sola",
+          "15/06/2026",
+          "6"
+        ],
+        [
+          "Gestione dei progetti",
+          "Organizzazione",
+          "Timo Vela",
+          "16/06/2026",
+          "3"
+        ],
+        [
+          "Dati e decisioni",
+          "Strumenti digitali",
+          "Lumo Riva",
+          "18/06/2026",
+          "7"
+        ],
+        [
+          "Collaborare in rete",
+          "Comunicazione",
+          "Nubi Sola",
+          "19/06/2026",
+          "5"
+        ],
+        [
+          "Pianificare il lavoro",
+          "Organizzazione",
+          "Vela Neri",
+          "22/06/2026",
+          "9"
+        ],
+        [
+          "Servizi accessibili",
+          "Servizi",
+          "Timo Vela",
+          "23/06/2026",
+          "4"
+        ]
+      ],
+      "form": [
+        "Titolo corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "docenti",
+      "title": "Docenti",
+      "description": "Elenco dei docenti interni e delle aree formative associate.",
+      "metrics": [
+        {
+          "label": "Docenti disponibili",
+          "value": "4"
+        },
+        {
+          "label": "Aree formative",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Docente",
+        "Area",
+        "Corsi assegnati",
+        "Modalità"
+      ],
+      "rows": [
+        [
+          "Lumo Riva",
+          "Comunicazione",
+          "2",
+          "Presenza"
+        ],
+        [
+          "Vela Neri",
+          "Strumenti digitali",
+          "2",
+          "Mista"
+        ],
+        [
+          "Nubi Sola",
+          "Servizi",
+          "2",
+          "Presenza"
+        ],
+        [
+          "Timo Vela",
+          "Organizzazione",
+          "2",
+          "Mista"
+        ],
+        [
+          "Lumo Riva",
+          "Comunicazione",
+          "2",
+          "Mista"
+        ],
+        [
+          "Vela Neri",
+          "Strumenti digitali",
+          "2",
+          "Presenza"
+        ],
+        [
+          "Nubi Sola",
+          "Servizi",
+          "2",
+          "Mista"
+        ],
+        [
+          "Timo Vela",
+          "Organizzazione",
+          "2",
+          "Presenza"
+        ]
+      ],
+      "form": [
+        "Docente",
+        "Area",
+        "Corsi assegnati",
+        "Modalità"
+      ]
+    },
+    {
+      "id": "calendario-corsi",
+      "title": "Date e sedi",
+      "description": "Consulta le prossime sessioni formative e i luoghi inventati in cui si svolgono.",
+      "metrics": [
+        {
+          "label": "Sessioni in programma",
+          "value": "8"
+        },
+        {
+          "label": "Sedi utilizzate",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Data",
+        "Sede",
+        "Modalità"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "12/06/2026",
+          "Aula Lume",
+          "Presenza"
+        ],
+        [
+          "Pratiche digitali",
+          "13/06/2026",
+          "Spazio Vela",
+          "Mista"
+        ],
+        [
+          "Accoglienza efficace",
+          "15/06/2026",
+          "Sala Nubi",
+          "Presenza"
+        ],
+        [
+          "Gestione dei progetti",
+          "16/06/2026",
+          "Aula Timo",
+          "Mista"
+        ],
+        [
+          "Dati e decisioni",
+          "18/06/2026",
+          "Aula Lume",
+          "Presenza"
+        ],
+        [
+          "Collaborare in rete",
+          "19/06/2026",
+          "Spazio Vela",
+          "Mista"
+        ],
+        [
+          "Pianificare il lavoro",
+          "22/06/2026",
+          "Sala Nubi",
+          "Presenza"
+        ],
+        [
+          "Servizi accessibili",
+          "23/06/2026",
+          "Aula Timo",
+          "Mista"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Data",
+        "Sede",
+        "Modalità"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
